@@ -1,0 +1,30 @@
+body{
+    background-color: chartreuse;
+
+}
+p{
+    color: red;
+    text-decoration: underline;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#boton{
+    background-color: yellow;
+    font-size: 30px;
+    color:blue;
+    border:10px solid violet
+}
+
+hr{
+    border: 4px dotted orange;
+}
+
+img{
+    display: block;
+    margin: auto;
+}
+
+a:hover{
+    color:darkorange;
+}

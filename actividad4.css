@@ -1,0 +1,9 @@
+img{
+    border:dashed red 6px;
+    
+}
+
+#toggleImg:checked ~ #imagen1{ /*selector de hermano general*/
+        display: none;
+    
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="actividad5.css">
+</head>
+<body>
+    <h2>Actividad 5 - Formularios</h2>
+    <form action="destino.php">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="nombre"><br>
+        <label for="contraseña">Contraseña:</label>
+        <input type="password" id="contraseña" placeholder="contraseña">
+        <br>
+        <label for="comentarios">Comentarios:</label>
+        <textarea id="comentarios" placeholder="Escribe tus comentarios aquí"></textarea>
+        <br>
+        <select id="opciones">
+            <option value="opcion1">Opción 1</option>
+            <option value="opcion2">Opción 2</option>
+            <option value="opcion3">Opción 3</option>
+        </select>
+        <br>
+        <input type="checkbox" id="suscripcion" class="ab">
+            <label for="suscripcion" class="ac">Suscribirse al boletín</label>
+        <br>
+        <input type="radio" id="genero_masculino" name="genero" value="masculino" class="ab">
+            <label for="genero_masculino" class="ac">Masculino</label>
+        <input type="radio" id="genero_femenino" name="genero" value="femenino" class="ab">
+            <label for="genero_femenino" class="ac">Femenino</label>
+        <br>
+        <button type="submit" onclick="window.alert('Datos enviados')">Enviar</button>   
+    </form>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" 
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" 
+    crossorigin="anonymous"></script>
+    <script src="actividad5.js"></script>
+</body>
+</html>

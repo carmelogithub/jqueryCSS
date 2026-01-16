@@ -1,0 +1,41 @@
+input{
+    margin:10px;
+    padding:10px;
+    width: 300px;
+}
+textarea,select{
+    margin:10px;
+    padding:10px;
+    width: 300px;
+  
+}
+.ab{
+    display:inline;
+    width: 30px;
+}
+#nombre{
+    background-color: yellow;
+}
+#contraseña{
+    border:solid red 4px
+}
+
+option{
+    font-style: italic;
+}
+
+button{
+    font-size: 30px;
+    color:red;
+}
+
+label{
+    display:block;
+    width: 200px;
+    color:blue;
+    font-style: italic;
+}
+
+.ac{
+    display:inline;
+}
